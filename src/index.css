@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small PDF-friendly defaults */
+html,body,#root { height:100%; }
+body { @apply bg-gray-50 font-sans; }
